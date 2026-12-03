@@ -24,9 +24,9 @@ Proyecto final: Sistema de visión por computadora completo · Universidad de Gu
 
 | Nombre completo | Código | Usuario de GitHub |
 |---|---|---|
-| Miguel Flores | [completar código] | MiguelF-AI |
-| Adin Rosas | [completar código] | adinrosas9280 |
-| Dennis Rubén [completar apellidos] | [completar código] | dennisrubenam01-netizen |
+| Miguel Omar Flores García| 221566292 | MiguelF-AI |
+| Adin Jared Rosas Silva| 221606359 | adinrosas9280 |
+| Dennis Rubén Alvarado Montes | 216575771 | dennisrubenam01-netizen |
 
 > Completa nombres completos y códigos antes de la entrega: el README debe listarlos tal cual.
 
