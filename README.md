@@ -4,7 +4,7 @@ Sistema de visión por computadora para segmentar y cuantificar tejido pulmonar 
 
 > Las máscaras son salida de modelos experimentales. **Uso académico, no es un dispositivo médico.**
 
-Proyecto final: Sistema de visión por computadora completo · Universidad de Guadalajara, Centro Universitario de Guadalajara (CUCEI/CUGDL), Licenciatura en Inteligencia Artificial y Ciencia de los Datos.
+Proyecto final: Sistema de visión por computadora completo · Universidad de Guadalajara, Centro Universitario de Guadalajara, Licenciatura en Inteligencia Artificial y Ciencia de los Datos.
 
 ---
 
