@@ -28,7 +28,6 @@ Proyecto final: Sistema de visión por computadora completo · Universidad de Gu
 | Adin Jared Rosas Silva| 221606359 | adinrosas9280 |
 | Dennis Rubén Alvarado Montes | 216575771 | dennisrubenam01-netizen |
 
-> Completa nombres completos y códigos antes de la entrega: el README debe listarlos tal cual.
 
 ---
 
